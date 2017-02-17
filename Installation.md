@@ -81,7 +81,7 @@ cp /usr/share/nginx/html/OpenAlertSystem/support/nginx/nginx.conf.example /etc/n
 # For NON-SSL
 cp /usr/share/nginx/html/OpenAlertSystem/support/nginx/oas.conf.example /etc/nginx/conf.d/oas.conf
 # For SSL
-cp /usr/share/nginx/html/garage/OpenAlertSystem/nginx/oas.conf.ssl.example /etc/nginx/conf.d/oas.conf
+cp /usr/share/nginx/html/OpenAlertSystem/support/nginx/oas.conf.ssl.example /etc/nginx/conf.d/oas.conf
 ```
 
 #### Setup Laravel
