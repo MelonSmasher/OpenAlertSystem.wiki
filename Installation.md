@@ -95,3 +95,16 @@ composer dump-autoload -o
 php artisan route:cache
 php artisan api:cache
 ```
+
+### Setup Queue Worker
+
+```bash
+yum install supervisor
+mkdir /var/log/oas
+cp /usr/share/nginx/html/OpenAlertSystem/support/supervisor/oas-worker.conf /etc/supervisord.d/oas-worker.conf
+supervisorctl reread
+supervisorctl update
+supervisorctl start oas-worker:*
+systemctl enable supervisord.service
+service supervisord start
+```
