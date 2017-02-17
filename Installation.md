@@ -103,7 +103,7 @@ yum install supervisor
 mkdir /var/log/oas
 systemctl enable supervisord.service
 service supervisord start
-cp /usr/share/nginx/html/OpenAlertSystem/support/supervisor/oas-worker.conf /etc/supervisord.d/oas-worker.conf
+cp /usr/share/nginx/html/OpenAlertSystem/support/supervisor/oas-worker.ini /etc/supervisord.d/oas-worker.ini
 supervisorctl reread
 supervisorctl update
 supervisorctl start oas-worker:*
