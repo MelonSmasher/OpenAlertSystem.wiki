@@ -51,7 +51,7 @@ mysql -u root -p
 ```
 
 ```mysql
-create database oas;
+create database oas_db;
 GRANT ALL PRIVILEGES ON oas_db.* To 'oas_user'@'localhost' IDENTIFIED BY 'SECRET';
 flush privileges;
 ```
