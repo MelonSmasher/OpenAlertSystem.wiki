@@ -27,17 +27,6 @@ RHEL/Centos/Debian:
 curl -sS https://getcomposer.org/installer | php -- --install-dir=/usr/local/bin --filename=composer
 ```
 
-#### Install NodeJS v6
-
-RHEL/Centos 7.x:
-
-```bash
-yum groupinstall 'Development Tools'
-curl --silent --location https://rpm.nodesource.com/setup_6.x | bash -
-yum -y install nodejs
-npm install -g yarn
-```
-
 ### Database:
 
 ```bash
