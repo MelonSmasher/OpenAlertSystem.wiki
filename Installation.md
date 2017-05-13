@@ -54,8 +54,7 @@ chown -R nginx:nginx /usr/share/nginx/html/OpenAlertSystem/
 su nginx
 cd OpenAlertSystem/
 cp .env.example .env
-composer install --prefer-dist --no-scripts
-yarn install
+composer install --no-interaction --no-scripts --no-dev;
 mkdir -p /usr/share/nginx/html/OpenAlertSystem/bootstrap/cache
 mkdir -p /usr/share/nginx/html/OpenAlertSystem/storage/
 chmod 0755 -R /usr/share/nginx/html/OpenAlertSystem/bootstrap/cache/
